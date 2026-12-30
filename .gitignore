@@ -1,0 +1,16 @@
+# Android and Gradle
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+
+# Windows/editor noise
+.DS_Store
+Thumbs.db
+error.log
+usage-cache.json
+settings.json
+token.dat

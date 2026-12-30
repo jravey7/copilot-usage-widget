@@ -1,0 +1,8 @@
+<resources>
+    <color name="background">#181C21</color>
+    <color name="surface">#222830</color>
+    <color name="text">#E6EAEE</color>
+    <color name="muted">#9BA6B2</color>
+    <color name="accent">#4CB5A8</color>
+    <color name="warning">#E3A94B</color>
+</resources>
